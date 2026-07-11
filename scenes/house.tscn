@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c0euc7415qlwu"]
+
+[ext_resource type="Texture2D" uid="uid://63f5c3cif1qo" path="res://Blue Buildings/House1.png" id="1_d7po0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2hdai"]
+size = Vector2(81, 41)
+
+[node name="house" type="StaticBody2D" unique_id=1694898301]
+
+[node name="House1" type="Sprite2D" parent="." unique_id=1940439046]
+texture = ExtResource("1_d7po0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=830861762]
+texture_filter = 1
+position = Vector2(1.5, 44.5)
+shape = SubResource("RectangleShape2D_2hdai")

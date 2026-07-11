@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://df5qs6iwqjups"]
+
+[ext_resource type="Texture2D" uid="uid://ucj2g4fks5ea" path="res://treetexture.tres" id="1_brfkd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2hdai"]
+size = Vector2(7, 3)
+
+[node name="Tree" type="StaticBody2D" unique_id=948480996]
+scale = Vector2(10, 10)
+
+[node name="Treetexture" type="Sprite2D" parent="." unique_id=1226562789]
+texture_filter = 1
+texture = ExtResource("1_brfkd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1125910809]
+position = Vector2(0.5, 10.5)
+shape = SubResource("RectangleShape2D_2hdai")

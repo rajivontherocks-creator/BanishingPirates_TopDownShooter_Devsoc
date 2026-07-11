@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dtq045siawl2d"]
+
+[ext_resource type="Texture2D" uid="uid://c107ewd6y0m07" path="res://Blue Buildings/Archery.png" id="1_ea1b2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2hdai"]
+size = Vector2(152, 117)
+
+[node name="Archery" type="StaticBody2D" unique_id=189359250]
+texture_filter = 1
+
+[node name="Archery" type="Sprite2D" parent="." unique_id=1476751174]
+position = Vector2(-1, 0)
+texture = ExtResource("1_ea1b2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=9258317]
+position = Vector2(-5, 42.5)
+shape = SubResource("RectangleShape2D_2hdai")

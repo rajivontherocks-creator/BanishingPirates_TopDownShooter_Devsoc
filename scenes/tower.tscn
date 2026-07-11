@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://osam7h4bnfuh"]
+
+[ext_resource type="Texture2D" uid="uid://cgjug8frllrf6" path="res://Blue Buildings/Tower.png" id="1_2x682"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2x682"]
+size = Vector2(67.65279, 99.20903)
+
+[node name="tower" type="StaticBody2D" unique_id=1826039039]
+
+[node name="Tower" type="Sprite2D" parent="." unique_id=2092748949]
+texture = ExtResource("1_2x682")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=749218846]
+texture_filter = 1
+position = Vector2(1.0000015, 64.5)
+rotation = -3.1415925
+scale = Vector2(0.9755696, -0.5745445)
+shape = SubResource("RectangleShape2D_2x682")

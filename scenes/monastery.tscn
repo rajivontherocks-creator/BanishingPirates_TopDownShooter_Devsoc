@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dran0u1xqph0g"]
+
+[ext_resource type="Texture2D" uid="uid://d1kutw4v0t3w7" path="res://Blue Buildings/Monastery.png" id="1_a2r47"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2hdai"]
+size = Vector2(81, 41)
+
+[node name="monastery" type="StaticBody2D" unique_id=1694898301]
+position = Vector2(431, 430)
+scale = Vector2(3.3917625, 2.8795524)
+
+[node name="Monastery" type="Sprite2D" parent="." unique_id=36641442]
+position = Vector2(-127.95708, -150.37059)
+texture = ExtResource("1_a2r47")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=830861762]
+texture_filter = 1
+position = Vector2(-127.66224, -62.856995)
+scale = Vector2(1.4266146, 2.4299715)
+shape = SubResource("RectangleShape2D_2hdai")

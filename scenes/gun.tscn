@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://3kwh4ss5xuyg"]
+
+[ext_resource type="Script" uid="uid://bbw8lsolk1a4q" path="res://scenes/gun.gd" id="1_og67c"]
+[ext_resource type="Texture2D" uid="uid://jkg6evf63rk0" path="res://scenes/Archer/Arrow.png" id="1_x77fm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2hdai"]
+size = Vector2(18, 3)
+
+[node name="gun" type="Area2D" unique_id=2044160468]
+texture_filter = 1
+scale = Vector2(2.0373116, 3.470361)
+script = ExtResource("1_og67c")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=588208836]
+scale = Vector2(1.2243639, 1.0750966)
+
+[node name="Arrow" type="Sprite2D" parent="Marker2D" unique_id=962310381]
+position = Vector2(25.657362, 0.26802662)
+scale = Vector2(0.4375, 0.3125)
+texture = ExtResource("1_x77fm")
+
+[node name="SpawnPoint" type="Marker2D" parent="Marker2D/Arrow" unique_id=1010100439]
+unique_name_in_owner = true
+position = Vector2(-12.828681, -0.85768515)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1252493643]
+position = Vector2(30.923105, 0)
+scale = Vector2(1.1940135, 1.0509362)
+shape = SubResource("RectangleShape2D_2hdai")
+
+[node name="Timer" type="Timer" parent="." unique_id=466357499]
+wait_time = 0.33
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
